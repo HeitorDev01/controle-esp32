@@ -4,7 +4,7 @@ Um controle feito em casa com **1 joystick + 2 botões**, que o PC, o celular ou
 
 ## 🕹️ Jogue o Brasas
 
-**[▶ Jogar no navegador](https://SEU_USUARIO.github.io/controle-esp32/)**
+**[▶ Jogar no navegador](https://heitordev01.github.io/controle-esp32/)**
 
 Um jogo de arcade em pixel art feito pra testar o controle: um cavaleiro num cenário vulcânico enfrenta morcegos de fogo e lesmas de cinza. A tela inicial mostra o controle acendendo ao vivo, assim você vê na hora se tudo está funcionando.
 
@@ -101,7 +101,7 @@ Um jogo de arcade em pixel art feito pra testar o controle: um cavaleiro num cen
 > Pra enviar outro código depois da versão USB: segure **BOOT**, aperte e solte **RST**, solte **BOOT** e envie de novo.
 
 ### 4. Jogar
-- Abra o **[Brasas](https://SEU_USUARIO.github.io/controle-esp32/)** no Chrome, aperte qualquer botão do controle e depois **A**.
+- Abra o **[Brasas](https://heitordev01.github.io/controle-esp32/)** no Chrome, aperte qualquer botão do controle e depois **A**.
 - No Windows, também dá pra testar em `Win + R` → `joy.cpl`.
 
 > ⚠️ **Não mexa no joystick enquanto a placa liga.** Nesse momento ela mede a posição "parada" dele.
